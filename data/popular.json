@@ -3,27 +3,27 @@
     {
       "title": "Extrusion Rate Smoothing - M3DP-UIP",
       "url": "/calc/extrusion-rate-smoothing",
-      "views": 1084
+      "views": 1083
     },
     {
       "title": "Calculators - M3DP",
       "url": "/calc/",
-      "views": 265
+      "views": 282
     },
     {
       "title": "Settings Assistant",
       "url": "/settings/",
-      "views": 227
+      "views": 224
     },
     {
       "title": "FDM Filament Finder - M3DP",
       "url": "/filament/",
-      "views": 121
+      "views": 119
     },
     {
       "title": "Minimal 3DP Ecosystem | Home",
       "url": "/",
-      "views": 105
+      "views": 107
     }
   ],
   "blog": [
@@ -37,7 +37,7 @@
     {
       "title": "Brick Effect Processor - M3DP",
       "url": "/tools/bricklayers/",
-      "views": 69
+      "views": 68
     },
     {
       "title": "Filament Deals | Minimal 3DP",
