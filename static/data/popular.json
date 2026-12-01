@@ -8,12 +8,12 @@
     {
       "title": "Calculators - M3DP",
       "url": "/calc/",
-      "views": 273
+      "views": 275
     },
     {
       "title": "Settings Assistant",
       "url": "/settings/",
-      "views": 225
+      "views": 227
     },
     {
       "title": "FDM Filament Finder - M3DP",
@@ -23,7 +23,7 @@
     {
       "title": "Minimal 3DP Ecosystem | Home",
       "url": "/",
-      "views": 107
+      "views": 105
     }
   ],
   "blog": [
@@ -37,12 +37,12 @@
     {
       "title": "Brick Effect Processor - M3DP",
       "url": "/tools/bricklayers/",
-      "views": 61
+      "views": 62
     },
     {
       "title": "Filament Deals | Minimal 3DP",
       "url": "/tools/deals/",
-      "views": 43
+      "views": 42
     }
   ],
   "projects": []
