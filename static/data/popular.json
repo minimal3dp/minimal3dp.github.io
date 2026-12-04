@@ -3,12 +3,12 @@
     {
       "title": "Extrusion Rate Smoothing - M3DP-UIP",
       "url": "/calc/extrusion-rate-smoothing",
-      "views": 1088
+      "views": 1089
     },
     {
       "title": "Calculators - M3DP",
       "url": "/calc/",
-      "views": 276
+      "views": 273
     },
     {
       "title": "Settings Assistant",
@@ -18,11 +18,11 @@
     {
       "title": "FDM Filament Finder - M3DP",
       "url": "/filament/",
-      "views": 125
+      "views": 126
     },
     {
-      "title": "Rotation Distance Calculator - M3DP-UIP",
-      "url": "/calc/rotation-distance",
+      "title": "Minimal 3DP Ecosystem | Home",
+      "url": "/",
       "views": 108
     }
   ],
@@ -42,7 +42,7 @@
     {
       "title": "Filament Deals | Minimal 3DP",
       "url": "/tools/deals/",
-      "views": 43
+      "views": 44
     }
   ],
   "projects": []
