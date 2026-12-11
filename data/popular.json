@@ -8,22 +8,22 @@
     {
       "title": "Calculators - M3DP",
       "url": "/calc/",
-      "views": 312
+      "views": 322
     },
     {
       "title": "Settings Assistant",
       "url": "/settings/",
-      "views": 215
+      "views": 219
     },
     {
       "title": "FDM Filament Finder - M3DP",
       "url": "/filament/",
-      "views": 122
+      "views": 119
     },
     {
-      "title": "Rotation Distance Calculator - M3DP-UIP",
-      "url": "/calc/rotation-distance",
-      "views": 103
+      "title": "Minimal 3DP Platform",
+      "url": "/calc/max-volumetric-speed",
+      "views": 108
     }
   ],
   "blog": [
@@ -37,12 +37,12 @@
     {
       "title": "Brick Effect Processor - M3DP",
       "url": "/tools/bricklayers/",
-      "views": 67
+      "views": 70
     },
     {
       "title": "Filament Deals | Minimal 3DP",
       "url": "/tools/deals/",
-      "views": 46
+      "views": 49
     }
   ],
   "projects": []
