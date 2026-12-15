@@ -7,7 +7,7 @@
       "thumbnail": "https://i.ytimg.com/vi/SBB21vMz26o/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=SBB21vMz26o",
       "publishedAt": "2026-06-22T14:00:10Z",
-      "viewCount": 6553,
+      "viewCount": 6558,
       "likeCount": 102,
       "commentCount": 22
     },
@@ -18,21 +18,21 @@
       "thumbnail": "https://i.ytimg.com/vi/Saq1DAMbo60/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Saq1DAMbo60",
       "publishedAt": "2026-11-15T18:00:28Z",
-      "viewCount": 4674,
-      "likeCount": 81,
+      "viewCount": 4724,
+      "likeCount": 82,
       "commentCount": 9
     },
     {
-      "id": "mDyOn0BTfzI",
-      "title": "OrcaSlicer 2.5 Alpha: Real 3D Textures From the Slicer",
-      "description": "This block's texture wasn't modeled. OrcaSlicer 2.5 added it in the slicer. Here's a first look at the biggest Orca Slicer release yet: Texture Displacement, Precise Seam, wipe inward, color mixing, p",
-      "thumbnail": "https://i.ytimg.com/vi/mDyOn0BTfzI/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mDyOn0BTfzI",
-      "publishedAt": "2026-10-31T19:06:48Z",
-      "viewCount": 3644,
-      "likeCount": 32,
-      "commentCount": 1
+      "id": "UuOqcF9IvYE",
+      "title": "Blobs on Every Corner? Fix It With OrcaSlicer Pressure Advance",
+      "description": "OrcaSlicer Calibration Masterclass Part 3: Fix Corner Blobbing & Gaps: OrcaSlicer Pressure Advance Calibration\n\nPressure Advance is the fix for blobby corners and gapped lines in OrcaSlicer \u2014 here's h",
+      "thumbnail": "https://i.ytimg.com/vi/UuOqcF9IvYE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UuOqcF9IvYE",
+      "publishedAt": "2026-08-09T15:00:33Z",
+      "viewCount": 3677,
+      "likeCount": 53,
+      "commentCount": 8
     }
   ],
-  "fetched_at": "2026-12-13T17:28:56Z"
+  "fetched_at": "2026-12-15T22:56:11Z"
 }
