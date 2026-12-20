@@ -1,24 +1,13 @@
 {
   "videos": [
     {
-      "id": "SBB21vMz26o",
-      "title": "OrcaSlicer 2.4 Officially Released! Testing the Massive Bridging Overhaul",
-      "description": "60% Stronger 3D Prints? Testing OrcaSlicer 2.4's NASA Gyroid Infill & Bridging Fixes!\n\nOrcaSlicer 2.4 is officially out of beta, and the structural updates are massive! Today, we are deep-diving into ",
-      "thumbnail": "https://i.ytimg.com/vi/SBB21vMz26o/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=SBB21vMz26o",
-      "publishedAt": "2026-06-22T14:00:10Z",
-      "viewCount": 6565,
-      "likeCount": 102,
-      "commentCount": 22
-    },
-    {
       "id": "Saq1DAMbo60",
       "title": "OrcaSlicer Reordered Its Calibration Menu. Here's Why.",
       "description": "OrcaSlicer Calibration Guide: Every Test, in the Right Order: https://minimal3dp.com/platform/tools/orcaslicer-calibration-guide/\n\nOrcaSlicer reordered its Calibration menu \u2014 top to bottom, it's now t",
       "thumbnail": "https://i.ytimg.com/vi/Saq1DAMbo60/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Saq1DAMbo60",
       "publishedAt": "2026-11-15T18:00:28Z",
-      "viewCount": 4814,
+      "viewCount": 4843,
       "likeCount": 82,
       "commentCount": 9
     },
@@ -29,10 +18,21 @@
       "thumbnail": "https://i.ytimg.com/vi/UuOqcF9IvYE/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UuOqcF9IvYE",
       "publishedAt": "2026-08-09T15:00:33Z",
-      "viewCount": 3769,
+      "viewCount": 3800,
       "likeCount": 53,
       "commentCount": 8
+    },
+    {
+      "id": "mDyOn0BTfzI",
+      "title": "OrcaSlicer 2.5 Alpha: Real 3D Textures From the Slicer",
+      "description": "This block's texture wasn't modeled. OrcaSlicer 2.5 added it in the slicer. Here's a first look at the biggest Orca Slicer release yet: Texture Displacement, Precise Seam, wipe inward, color mixing, p",
+      "thumbnail": "https://i.ytimg.com/vi/mDyOn0BTfzI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mDyOn0BTfzI",
+      "publishedAt": "2026-10-31T19:06:48Z",
+      "viewCount": 3693,
+      "likeCount": 32,
+      "commentCount": 1
     }
   ],
-  "fetched_at": "2026-12-19T09:03:55Z"
+  "fetched_at": "2026-12-20T09:15:18Z"
 }
