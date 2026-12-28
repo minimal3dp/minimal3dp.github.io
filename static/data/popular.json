@@ -3,27 +3,27 @@
     {
       "title": "Calculators - M3DP",
       "url": "/calc/",
-      "views": 278
+      "views": 281
     },
     {
       "title": "Settings Assistant",
       "url": "/settings/",
-      "views": 166
+      "views": 151
     },
     {
       "title": "Minimal 3DP Platform",
       "url": "/calc/max-volumetric-speed",
-      "views": 118
-    },
-    {
-      "title": "Minimal 3DP Ecosystem | Home",
-      "url": "/",
-      "views": 99
+      "views": 117
     },
     {
       "title": "FDM Filament Finder - M3DP",
       "url": "/filament/",
-      "views": 99
+      "views": 110
+    },
+    {
+      "title": "Minimal 3DP Ecosystem | Home",
+      "url": "/",
+      "views": 101
     }
   ],
   "blog": [],
@@ -31,12 +31,12 @@
     {
       "title": "Brick Effect Processor - M3DP",
       "url": "/tools/bricklayers/",
-      "views": 76
+      "views": 75
     },
     {
       "title": "Filament Deals | Minimal 3DP",
       "url": "/tools/deals/",
-      "views": 35
+      "views": 33
     }
   ],
   "projects": []
